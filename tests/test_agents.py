@@ -6,7 +6,8 @@ from agents import CTFHintAgent, CurriculumAgent, PersonalizationAgent, QuizAgen
 from tests.conftest import FakeLLM
 
 
-def test_demo_agents_need_no_key():
+def test_demo_agents_need_no_key(monkeypatch):
+    monkeypatch.setenv("DEMO_MODE", "true")
     assert CurriculumAgent().generate_curriculum("sql injection").startswith("# Learning Path")
     assert "Hint 1" in CTFHintAgent().generate_hints("login form", "web")
     assert PersonalizationAgent().recommend_next_topic("{}", [])
@@ -78,9 +79,10 @@ def test_quiz_returns_empty_list_on_unparseable_reply(monkeypatch):
 
 
 def test_quiz_rejects_bad_counts():
+    agent = QuizAgent(llm=FakeLLM(""))
     for n in (0, 11):
         with pytest.raises(ValueError):
-            QuizAgent().generate_quiz("linux", n)
+            agent.generate_quiz("linux", n)
 
 
 def test_ctf_hint_prompt_forbids_giving_the_flag(monkeypatch):
