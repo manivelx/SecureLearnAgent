@@ -2,6 +2,11 @@ name: live Gemini integration
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/live-gemini.yml"
+      - "tests/test_live_gemini.py"
 
 jobs:
   live-gemini:
