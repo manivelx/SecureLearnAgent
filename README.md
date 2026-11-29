@@ -42,7 +42,7 @@ graph TD
 
 - **CurriculumAgent**: Markdown learning path for a topic.
 - **CTFHintAgent**: three progressive hints. The prompt tells the model not to give the flag, but a model can still slip, so treat hints as guidance.
-- **QuizAgent**: multiple-choice questions parsed from JSON. Malformed questions are dropped.
+- **QuizAgent**: multiple-choice questions parsed from JSON. Quiz output is validated against a strict four-option schema (A–D); malformed items are dropped and results are capped at the requested count.
 - **PersonalizationAgent**: recommends one topic using weak areas (quiz scores under 70%) and topics studied.
 - **ProfileManager**: JSON file with topics studied, quiz scores, weak areas and a daily streak. Missing or corrupt files fall back to defaults.
 
