@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="./readme-banner.svg" alt="SecureLearn Agent — GUIDED STUDY · PROGRESSIVE CTF HINTS · QUIZ FEEDBACK" width="100%" />
+  <img src="./readme-banner.svg" alt="SecureLearnAgent project banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Gemini_Live_Mode-0F9D8A?style=for-the-badge&labelColor=171717" alt="Gemini Live Mode" />
-  <img src="https://img.shields.io/badge/Offline_Demo_Mode-60A5FA?style=for-the-badge&labelColor=171717" alt="Offline Demo Mode" />
+  <img src="https://img.shields.io/badge/Gemini_API_%C2%B7_Optional-0F9D8A?style=for-the-badge&labelColor=171717" alt="Gemini API · Optional" />
+  <img src="https://img.shields.io/badge/Offline_Demo_Fixtures-60A5FA?style=for-the-badge&labelColor=171717" alt="Offline Demo Fixtures" />
   <img src="https://img.shields.io/badge/Progressive_CTF_Hints-FACC15?style=for-the-badge&labelColor=171717" alt="Progressive CTF Hints" />
-  <img src="https://img.shields.io/badge/Quiz_Schema_Checks-A78BFA?style=for-the-badge&labelColor=171717" alt="Quiz Schema Checks" />
+  <img src="https://img.shields.io/badge/Quiz_Schema_Validation-A78BFA?style=for-the-badge&labelColor=171717" alt="Quiz Schema Validation" />
   <img src="https://img.shields.io/badge/Student_Profile_JSON-34D399?style=for-the-badge&labelColor=171717" alt="Student Profile JSON" />
 </p>
 
