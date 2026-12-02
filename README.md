@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="./logo.svg" width="100%" alt="SecureLearn Agent project banner" />
-</p>
 <h1 align="center">SecureLearn Agent</h1>
 <p align="center"><strong>Learn a concept. Work a challenge. Review the gaps.</strong></p>
 <p align="center">
