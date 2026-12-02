@@ -1,4 +1,4 @@
-# ◉ SecureLearn Agent
+# ⚑ SecureLearn Agent
 
 A command-line cybersecurity study companion for building learning paths, practising with progressive CTF hints, taking short quizzes and reviewing weak topics.
 
