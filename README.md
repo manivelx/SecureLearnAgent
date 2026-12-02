@@ -1,14 +1,15 @@
 <p align="center">
-  <img src="./logo.svg" width="72" height="72" alt="SecureLearn open book" />
+  <img src="./logo.svg" width="96" height="96" alt="SecureLearn open book" />
 </p>
 <h1 align="center">SecureLearn Agent</h1>
 <p align="center"><strong>Learn a concept. Work a challenge. Review the gaps.</strong></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=20232a&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Gemini_API_%C2%B7_Optional-4285F4?style=flat-square&labelColor=20232a" alt="Gemini API · Optional" />
-  <img src="https://img.shields.io/badge/MCP_Server-6B8E23?style=flat-square&labelColor=20232a" alt="MCP Server" />
-  <img src="https://img.shields.io/badge/pytest-4B9AC8?style=flat-square&labelColor=20232a&logo=pytest&logoColor=white" alt="pytest" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&labelColor=20232a&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Gemini_API_%C2%B7_Optional-4285F4?style=for-the-badge&labelColor=20232a" alt="Gemini API · Optional" />
+  <img src="https://img.shields.io/badge/MCP_Server-6B8E23?style=for-the-badge&labelColor=20232a" alt="MCP Server" />
+  <img src="https://img.shields.io/badge/pytest-4B9AC8?style=for-the-badge&labelColor=20232a&logo=pytest&logoColor=white" alt="pytest" />
 </p>
+
 
 A command-line cybersecurity study companion for building topic paths, practising CTF challenges with progressive hints, taking short quizzes and reviewing weak areas. Demo mode works without an API key.
 
