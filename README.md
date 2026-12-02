@@ -1,7 +1,14 @@
-![Python](https://img.shields.io/badge/python-3.10%2B-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:351010&height=170&section=header&text=SecureLearn%20Agent&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=CYBERSECURITY%20EDUCATION%20%C2%B7%20CLI%20%C2%B7%20MCP&descAlignY=70&descSize=14" alt="SecureLearn Agent — CYBERSECURITY EDUCATION · CLI · MCP" width="100%" />
+</p>
 
-# SecureLearn Agent
+<p align="center">
+  <img src="https://img.shields.io/badge/BUILT%20BY-MANIVELX-E53935?style=for-the-badge&labelColor=171717" alt="Built by manivelx" />
+  <a href="https://github.com/manivelx"><img src="https://img.shields.io/badge/GITHUB-%40manivelx-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub profile" /></a>
+  <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-E53935?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
+</p>
+
+---
 
 A command-line study assistant for cybersecurity students. It builds learning paths, gives progressive CTF hints without revealing the flag, runs short quizzes, and suggests what to study next from your quiz history. It also exposes two of these as local MCP tools.
 
